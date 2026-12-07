@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Mirajul Islam</h1>
+<h1 align="center">Hi</h1>
 
 - Reach me **islamm2024@my.fit.edu**
 
